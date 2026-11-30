@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Book">
+  <title>Book</title>
+  <rect width="64" height="64" rx="12" fill="#1f4e79"/>
+  <path d="M10 16c8-3 16-3 22 1v32c-6-4-14-4-22-1z" fill="#ffffff"/>
+  <path d="M54 16c-8-3-16-3-22 1v32c6-4 14-4 22-1z" fill="#dbe7f3"/>
+</svg>

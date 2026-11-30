@@ -1,0 +1,28 @@
+
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+
+# Build output
+dist/
+build/
+.next/
+out/
+target/
+coverage/
+
+# Local scratch
+.tmp/
+
+# Editor / OS metadata
+.DS_Store
+Thumbs.db
+
+# Local secrets: never commit
+.env
+.env.local
+.env.*.local
+
+# Firebase project binding (copy from .firebaserc.example)
+.firebaserc
